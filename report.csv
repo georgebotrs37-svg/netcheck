@@ -1,0 +1,3 @@
+ip,port,service,risk,advice
+127.0.0.1,135,MS-RPC,MEDIUM,"Block between user segments"
+127.0.0.1,445,SMB,HIGH,"Disable SMBv1, patch, block between segments"
